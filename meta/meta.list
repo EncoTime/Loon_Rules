@@ -1,6 +1,6 @@
 # meta — Loon 规则（自动生成，勿手改）
-# 上游 1/1 个源，共 549 条
-# 生成时间：2026-12-03T00:34:25+08:00
+# 上游 1/1 个源，共 550 条
+# 生成时间：2026-12-04T04:51:42+08:00
 DOMAIN-SUFFIX,aboutfacebook.com,Meta
 DOMAIN-SUFFIX,accessfacebookfromschool.com,Meta
 DOMAIN-SUFFIX,accountkit.com,Meta
@@ -524,6 +524,7 @@ DOMAIN-SUFFIX,theinstagramhack.com,Meta
 DOMAIN-SUFFIX,threads.com,Meta
 DOMAIN-SUFFIX,threads.net,Meta
 DOMAIN-SUFFIX,toplayerserver.com,Meta
+DOMAIN-SUFFIX,vibes.ai,Meta
 DOMAIN-SUFFIX,viewpointsfromfacebook.com,Meta
 DOMAIN-SUFFIX,wa.me,Meta
 DOMAIN-SUFFIX,web-instagram.net,Meta
