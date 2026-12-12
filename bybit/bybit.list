@@ -1,6 +1,6 @@
 # bybit — Loon 规则（自动生成，勿手改）
 # 上游 3/4 个源，共 51 条
-# 生成时间：2026-12-11T18:46:30+08:00
+# 生成时间：2026-12-12T18:53:09+08:00
 DOMAIN-SUFFIX,byabcd.com,Bybit
 DOMAIN-SUFFIX,byabcde.com,Bybit
 DOMAIN-SUFFIX,byapis.com,Bybit
