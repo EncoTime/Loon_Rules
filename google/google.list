@@ -1,6 +1,6 @@
 # google — Loon 规则（自动生成，勿手改）
-# 上游 1/1 个源，共 807 条
-# 生成时间：2026-12-15T23:16:08+08:00
+# 上游 1/1 个源，共 810 条
+# 生成时间：2026-12-16T17:26:06+08:00
 DOMAIN-SUFFIX,0emm.com,Google
 DOMAIN-SUFFIX,1e100.net,Google
 DOMAIN-SUFFIX,1ucrs.com,Google
@@ -157,6 +157,7 @@ DOMAIN-SUFFIX,devsitetest.how,Google
 DOMAIN-SUFFIX,dialogflow.com,Google
 DOMAIN-SUFFIX,digitalassetlinks.org,Google
 DOMAIN-SUFFIX,docs.new,Google
+DOMAIN-SUFFIX,doubleclick.ne.jp,Google
 DOMAIN-SUFFIX,episodic.com,Google
 DOMAIN-SUFFIX,fastlane.ci,Google
 DOMAIN-SUFFIX,fastlane.tools,Google
@@ -175,6 +176,7 @@ DOMAIN-SUFFIX,foofle.com,Google
 DOMAIN-SUFFIX,froogle.com,Google
 DOMAIN-SUFFIX,fuchsia.dev,Google
 DOMAIN-SUFFIX,g-tun.com,Google
+DOMAIN-SUFFIX,g.ai,Google
 DOMAIN-SUFFIX,g.cn,Google
 DOMAIN-SUFFIX,g.co,Google
 DOMAIN-SUFFIX,g.dev,Google
@@ -622,6 +624,7 @@ DOMAIN-SUFFIX,xn--qcka1pmc,Google
 DOMAIN-SUFFIX,xplr.co,Google
 DOMAIN-SUFFIX,youtu.be,Google
 DOMAIN-SUFFIX,youtube,Google
+DOMAIN-SUFFIX,youtube-3rd-party.com,Google
 DOMAIN-SUFFIX,youtube-nocookie.com,Google
 DOMAIN-SUFFIX,youtube.ae,Google
 DOMAIN-SUFFIX,youtube.al,Google
