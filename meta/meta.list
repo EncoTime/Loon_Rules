@@ -1,6 +1,6 @@
 # meta — Loon 规则（自动生成，勿手改）
-# 上游 1/1 个源，共 550 条
-# 生成时间：2026-12-24T09:10:32+08:00
+# 上游 2/2 个源，共 544 条
+# 生成时间：2026-12-24T11:43:53+08:00
 DOMAIN-SUFFIX,aboutfacebook.com,Meta
 DOMAIN-SUFFIX,accessfacebookfromschool.com,Meta
 DOMAIN-SUFFIX,accountkit.com,Meta
@@ -13,9 +13,6 @@ DOMAIN-SUFFIX,acheterfollowersinstagram.com,Meta
 DOMAIN-SUFFIX,advancediddetection.com,Meta
 DOMAIN-SUFFIX,askfacebook.net,Meta
 DOMAIN-SUFFIX,askfacebook.org,Meta
-DOMAIN-SUFFIX,atdmt2.com,Meta
-DOMAIN-SUFFIX,atlasdmt.com,Meta
-DOMAIN-SUFFIX,atlasonepoint.com,Meta
 DOMAIN-SUFFIX,atmeta.com,Meta
 DOMAIN-SUFFIX,atscaleconference.com,Meta
 DOMAIN-SUFFIX,binoculus.com,Meta
@@ -31,7 +28,6 @@ DOMAIN-SUFFIX,cdninstagram.com,Meta
 DOMAIN-SUFFIX,celebgramme.com,Meta
 DOMAIN-SUFFIX,chickstagram.com,Meta
 DOMAIN-SUFFIX,china-facebook.com,Meta
-DOMAIN-SUFFIX,click-url.com,Meta
 DOMAIN-SUFFIX,como-hackearfacebook.com,Meta
 DOMAIN-SUFFIX,componentkit.org,Meta
 DOMAIN-SUFFIX,crowdtangle.com,Meta
@@ -319,9 +315,6 @@ DOMAIN-SUFFIX,fbrpms.com,Meta
 DOMAIN-SUFFIX,fbsbx.com,Meta
 DOMAIN-SUFFIX,fbsbx.net,Meta
 DOMAIN-SUFFIX,fbsupport-covid.net,Meta
-DOMAIN-SUFFIX,fbthirdpartypixel.com,Meta
-DOMAIN-SUFFIX,fbthirdpartypixel.net,Meta
-DOMAIN-SUFFIX,fbthirdpartypixel.org,Meta
 DOMAIN-SUFFIX,fburl.com,Meta
 DOMAIN-SUFFIX,fbwat.ch,Meta
 DOMAIN-SUFFIX,fbworkmail.com,Meta
@@ -409,6 +402,7 @@ DOMAIN-SUFFIX,instagda.com,Meta
 DOMAIN-SUFFIX,instagify.com,Meta
 DOMAIN-SUFFIX,instagmania.com,Meta
 DOMAIN-SUFFIX,instagor.com,Meta
+DOMAIN-SUFFIX,instagr.am,Meta
 DOMAIN-SUFFIX,instagram-brand.com,Meta
 DOMAIN-SUFFIX,instagram-engineering.com,Meta
 DOMAIN-SUFFIX,instagram-help.com,Meta
@@ -453,9 +447,8 @@ DOMAIN-SUFFIX,internet.org,Meta
 DOMAIN-SUFFIX,intgram.com,Meta
 DOMAIN-SUFFIX,kingstagram.com,Meta
 DOMAIN-SUFFIX,klik.me,Meta
-DOMAIN-SUFFIX,liverail.com,Meta
-DOMAIN-SUFFIX,liverail.tv,Meta
 DOMAIN-SUFFIX,llama.com,Meta
+DOMAIN-SUFFIX,llamameta.net,Meta
 DOMAIN-SUFFIX,lnstagram-help.com,Meta
 DOMAIN-SUFFIX,login-account.net,Meta
 DOMAIN-SUFFIX,m.me,Meta
@@ -493,7 +486,6 @@ DOMAIN-SUFFIX,oculusrift.com,Meta
 DOMAIN-SUFFIX,oculusvr.com,Meta
 DOMAIN-SUFFIX,ogp.me,Meta
 DOMAIN-SUFFIX,oninstagram.com,Meta
-DOMAIN-SUFFIX,online-deals.net,Meta
 DOMAIN-SUFFIX,online-instagram.com,Meta
 DOMAIN-SUFFIX,onlineinstagram.com,Meta
 DOMAIN-SUFFIX,opencreate.org,Meta
@@ -504,6 +496,7 @@ DOMAIN-SUFFIX,powersunitedvr.com,Meta
 DOMAIN-SUFFIX,pyrobot.org,Meta
 DOMAIN-SUFFIX,reachtheworldonfacebook.com,Meta
 DOMAIN-SUFFIX,react.com,Meta
+DOMAIN-SUFFIX,react.dev,Meta
 DOMAIN-SUFFIX,reactjs.com,Meta
 DOMAIN-SUFFIX,reactjs.org,Meta
 DOMAIN-SUFFIX,recoiljs.org,Meta
@@ -531,6 +524,7 @@ DOMAIN-SUFFIX,web-instagram.net,Meta
 DOMAIN-SUFFIX,whatsapp-plus.info,Meta
 DOMAIN-SUFFIX,whatsapp-plus.me,Meta
 DOMAIN-SUFFIX,whatsapp-plus.net,Meta
+DOMAIN-SUFFIX,whatsapp.biz,Meta
 DOMAIN-SUFFIX,whatsapp.cc,Meta
 DOMAIN-SUFFIX,whatsapp.com,Meta
 DOMAIN-SUFFIX,whatsapp.info,Meta

@@ -18,13 +18,22 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 运行自检
+        run: python3 scripts/test_build.py
+
       - name: 构建全部规则（遍历含 sources.json 的目录）
+        id: build
         run: |
+          failed=0
           for dir in */sources.json; do
             rule_dir=$(dirname "$dir")
             echo "=== 构建 $rule_dir ==="
-            python3 scripts/build.py "$rule_dir"
+            if ! python3 scripts/build.py "$rule_dir"; then
+              echo "::error::构建 $rule_dir 失败"
+              failed=1
+            fi
           done
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
 
       - name: 提交（有变化才 commit）
         run: |
@@ -37,3 +46,7 @@ jobs:
           else
             echo "无变化，跳过提交"
           fi
+
+      - name: 汇总构建状态
+        if: steps.build.outputs.failed != '0'
+        run: exit 1

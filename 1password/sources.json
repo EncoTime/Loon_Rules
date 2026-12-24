@@ -4,5 +4,7 @@
   "sources": [
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/agilebits.list"
   ],
-  "exclude": []
+  "exclude": [
+    "1password.drift.click"
+  ]
 }

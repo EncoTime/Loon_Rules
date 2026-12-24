@@ -1,18 +1,20 @@
 # google — Loon 规则（自动生成，勿手改）
-# 上游 1/1 个源，共 810 条
-# 生成时间：2026-12-24T09:10:32+08:00
+# 上游 2/2 个源，共 802 条
+# 生成时间：2026-12-24T11:43:52+08:00
 DOMAIN-SUFFIX,0emm.com,Google
 DOMAIN-SUFFIX,1e100.net,Google
 DOMAIN-SUFFIX,1ucrs.com,Google
 DOMAIN-SUFFIX,265.com,Google
 DOMAIN-SUFFIX,466453.com,Google
+DOMAIN-SUFFIX,abc.xyz,Google
 DOMAIN-SUFFIX,actifio.com,Google
-DOMAIN-SUFFIX,adgoogle.net,Google
-DOMAIN-SUFFIX,admeld.com,Google
 DOMAIN-SUFFIX,ai.studio,Google
+DOMAIN-SUFFIX,amp.dev,Google
+DOMAIN-SUFFIX,ampproject.org,Google
 DOMAIN-SUFFIX,android,Google
 DOMAIN-SUFFIX,android.com,Google
 DOMAIN-SUFFIX,androidify.com,Google
+DOMAIN-SUFFIX,angular.dev,Google
 DOMAIN-SUFFIX,angulardart.org,Google
 DOMAIN-SUFFIX,api.ai,Google
 DOMAIN-SUFFIX,apigee.com,Google
@@ -139,15 +141,14 @@ DOMAIN-SUFFIX,coova.com,Google
 DOMAIN-SUFFIX,coova.net,Google
 DOMAIN-SUFFIX,coova.org,Google
 DOMAIN-SUFFIX,crashlytics.com,Google
-DOMAIN-SUFFIX,crossmediapanel.com,Google
+DOMAIN-SUFFIX,crbug.com,Google
 DOMAIN-SUFFIX,crr.com,Google
+DOMAIN-SUFFIX,crrev.com,Google
 DOMAIN-SUFFIX,cs4hs.com,Google
 DOMAIN-SUFFIX,dart.dev,Google
 DOMAIN-SUFFIX,dartlang.org,Google
 DOMAIN-SUFFIX,dartpad.dev,Google
-DOMAIN-SUFFIX,dartsearch.net,Google
 DOMAIN-SUFFIX,dataliberation.org,Google
-DOMAIN-SUFFIX,dclk,Google
 DOMAIN-SUFFIX,debug.com,Google
 DOMAIN-SUFFIX,debugproject.com,Google
 DOMAIN-SUFFIX,deepmind.com,Google
@@ -157,7 +158,6 @@ DOMAIN-SUFFIX,devsitetest.how,Google
 DOMAIN-SUFFIX,dialogflow.com,Google
 DOMAIN-SUFFIX,digitalassetlinks.org,Google
 DOMAIN-SUFFIX,docs.new,Google
-DOMAIN-SUFFIX,doubleclick.ne.jp,Google
 DOMAIN-SUFFIX,episodic.com,Google
 DOMAIN-SUFFIX,fastlane.ci,Google
 DOMAIN-SUFFIX,fastlane.tools,Google
@@ -221,7 +221,6 @@ DOMAIN-SUFFIX,googil.com,Google
 DOMAIN-SUFFIX,googl.com,Google
 DOMAIN-SUFFIX,google,Google
 DOMAIN-SUFFIX,google-access.net,Google
-DOMAIN-SUFFIX,google-syndication.com,Google
 DOMAIN-SUFFIX,google.ad,Google
 DOMAIN-SUFFIX,google.ae,Google
 DOMAIN-SUFFIX,google.al,Google
@@ -535,6 +534,7 @@ DOMAIN-SUFFIX,picasaweb.org,Google
 DOMAIN-SUFFIX,picnik.com,Google
 DOMAIN-SUFFIX,pittpatt.com,Google
 DOMAIN-SUFFIX,pixate.com,Google
+DOMAIN-SUFFIX,plus.codes,Google
 DOMAIN-SUFFIX,polymer-project.org,Google
 DOMAIN-SUFFIX,polymerproject.org,Google
 DOMAIN-SUFFIX,postini.com,Google
@@ -552,8 +552,6 @@ DOMAIN-SUFFIX,run.app,Google
 DOMAIN-SUFFIX,savethedate.foo,Google
 DOMAIN-SUFFIX,saynow.com,Google
 DOMAIN-SUFFIX,schemer.com,Google
-DOMAIN-SUFFIX,screenwisetrends.com,Google
-DOMAIN-SUFFIX,screenwisetrendspanel.com,Google
 DOMAIN-SUFFIX,sheets.new,Google
 DOMAIN-SUFFIX,slides.new,Google
 DOMAIN-SUFFIX,snapseed.com,Google
@@ -791,11 +789,7 @@ DOMAIN-SUFFIX,youtubemobilesupport.com,Google
 DOMAIN-SUFFIX,yt.be,Google
 DOMAIN-SUFFIX,ytimg.com,Google
 DOMAIN-SUFFIX,zukunftswerkstatt.de,Google
-DOMAIN,apps5.oingo.com,Google
 DOMAIN,avail.googleflights.net,Google
-DOMAIN,clickserve.cc-dt.com,Google
-DOMAIN,dartsearch-cn.net,Google
-DOMAIN,gonglchuangl.net,Google
 DOMAIN,gongyichuangyi.net,Google
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com,Google
 DOMAIN,googleapis-cn.com,Google
@@ -807,7 +801,5 @@ DOMAIN,qiao-cn.com,Google
 DOMAIN,qpx.googleflights.net,Google
 DOMAIN,recaptcha-cn.net,Google
 DOMAIN,recaptcha.net,Google
-DOMAIN,www.destinationurl.com,Google
-DOMAIN,www.pxcc.com,Google
 DOMAIN,www.recaptcha-cn.net,Google
 DOMAIN,www.recaptcha.net,Google

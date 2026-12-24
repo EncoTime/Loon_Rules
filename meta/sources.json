@@ -2,10 +2,28 @@
   "name": "meta",
   "policy": "Meta",
   "sources": [
-    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/meta.list"
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/meta.list",
+    "https://raw.githubusercontent.com/uhovohu/mihomo-rules/HEAD/add/geosite/meta.yaml"
+  ],
+  "include": [
+    "DOMAIN-SUFFIX,instagr.am",
+    "DOMAIN-SUFFIX,whatsapp.biz"
   ],
   "exclude": [
+    "analytics.facebook.com",
+    "atdmt2.com",
+    "atlasdmt.com",
+    "atlasonepoint.com",
+    "click-url.com",
     "facebookads.com",
-    "freefacebookads.net"
+    "fbthirdpartypixel.com",
+    "fbthirdpartypixel.net",
+    "fbthirdpartypixel.org",
+    "freefacebookads.net",
+    "liverail.com",
+    "liverail.tv",
+    "online-deals.net",
+    "pixel.facebook.com",
+    "tiqcdn.com"
   ]
 }

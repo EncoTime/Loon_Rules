@@ -2,13 +2,18 @@
   "name": "cloudflare",
   "policy": "Cloudflare",
   "sources": [
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cloudflare.list",
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list",
+    "https://raw.githubusercontent.com/uhovohu/mihomo-rules/HEAD/add/geosite/cloudflare@!cn.yaml",
     "https://www.cloudflare.com/ips-v4",
     "https://www.cloudflare.com/ips-v6"
   ],
   "exclude": [
     "pages.dev",
     "workers.dev",
-    "trycloudflare.com"
+    "trycloudflare.com",
+    "r2.dev",
+    "cloudflareinsights.com",
+    "cloudflareinsights-cn.com"
   ]
 }

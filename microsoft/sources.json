@@ -2,8 +2,27 @@
   "name": "microsoft",
   "policy": "Microsoft",
   "sources": [
-    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list",
-    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/microsoft.list"
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/microsoft.list",
+    "https://raw.githubusercontent.com/uhovohu/mihomo-rules/HEAD/add/geosite/microsoft.yaml"
   ],
-  "exclude": []
+  "exclude": [
+    "DOMAIN-KEYWORD,microsoft",
+    "DOMAIN-SUFFIX,onedrive",
+    "DOMAIN-SUFFIX,onedriveupdater",
+    "aicscience.com",
+    "binads.com",
+    "bingads.com",
+    "browser.events.data.msn.cn",
+    "browser.events.data.msn.com",
+    "clarity.ms",
+    "dwh5.com",
+    "ingads.com",
+    "mediago.io",
+    "microsoftads.com",
+    "microsoftadvertising.com",
+    "microsoftmetrics.cn",
+    "msads.net",
+    "nelreports.net",
+    "telemetry.appex.search.prod.ms.akadns.net"
+  ]
 }
