@@ -1,9 +1,8 @@
 # microsoft — Loon 规则（自动生成，勿手改）
-# 上游 2/2 个源，共 750 条
-# 生成时间：2026-12-24T11:45:40+08:00
-DOMAIN-KEYWORD,1drv,Microsoft
-DOMAIN-KEYWORD,onedrive,Microsoft
-DOMAIN-KEYWORD,skydrive,Microsoft
+# 上游 2/2 个源，共 754 条
+# 生成时间：2026-12-25T09:04:52+08:00
+DOMAIN-SUFFIX,1drv.com,Microsoft
+DOMAIN-SUFFIX,1drv.ms,Microsoft
 DOMAIN-SUFFIX,21vbc.com,Microsoft
 DOMAIN-SUFFIX,21vbluecloud.com,Microsoft
 DOMAIN-SUFFIX,21vbluecloud.net,Microsoft
@@ -551,6 +550,12 @@ DOMAIN-SUFFIX,officeplus.cn,Microsoft
 DOMAIN-SUFFIX,officeppe.com,Microsoft
 DOMAIN-SUFFIX,officeppe.net,Microsoft
 DOMAIN-SUFFIX,officewebapps.cn,Microsoft
+DOMAIN-SUFFIX,onedrive.co,Microsoft
+DOMAIN-SUFFIX,onedrive.co.uk,Microsoft
+DOMAIN-SUFFIX,onedrive.com,Microsoft
+DOMAIN-SUFFIX,onedrive.eu,Microsoft
+DOMAIN-SUFFIX,onedrive.net,Microsoft
+DOMAIN-SUFFIX,onedrive.org,Microsoft
 DOMAIN-SUFFIX,onenote.com,Microsoft
 DOMAIN-SUFFIX,onenote.net,Microsoft
 DOMAIN-SUFFIX,onestore.ms,Microsoft
@@ -625,7 +630,6 @@ DOMAIN-SUFFIX,sovcloud-static.cn,Microsoft
 DOMAIN-SUFFIX,sovcloud-usercontent.cn,Microsoft
 DOMAIN-SUFFIX,sovcloud.cn,Microsoft
 DOMAIN-SUFFIX,spo-msedge.net,Microsoft
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net,Microsoft
 DOMAIN-SUFFIX,sprinklesapp.com,Microsoft
 DOMAIN-SUFFIX,sqlserveronlinux.com,Microsoft
 DOMAIN-SUFFIX,staffhub.ms,Microsoft
