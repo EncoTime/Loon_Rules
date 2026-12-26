@@ -1,6 +1,6 @@
 # google — Loon 规则（自动生成，勿手改）
-# 上游 2/2 个源，共 802 条
-# 生成时间：2026-12-24T11:43:52+08:00
+# 上游 2/2 个源，共 803 条
+# 生成时间：2026-12-26T08:55:12+08:00
 DOMAIN-SUFFIX,0emm.com,Google
 DOMAIN-SUFFIX,1e100.net,Google
 DOMAIN-SUFFIX,1ucrs.com,Google
@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,265.com,Google
 DOMAIN-SUFFIX,466453.com,Google
 DOMAIN-SUFFIX,abc.xyz,Google
 DOMAIN-SUFFIX,actifio.com,Google
+DOMAIN-SUFFIX,ai.dev,Google
 DOMAIN-SUFFIX,ai.studio,Google
 DOMAIN-SUFFIX,amp.dev,Google
 DOMAIN-SUFFIX,ampproject.org,Google
